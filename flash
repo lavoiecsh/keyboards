@@ -1,0 +1,10 @@
+#!/bin/bash
+
+while [ ! -e /dev/sdb ]; do
+    echo 'Device not detected'
+    sleep 2
+done
+
+echo 'Device detected! Copying'
+
+run0 dd if=$1 of=/dev/sdb
