@@ -170,7 +170,7 @@ BOTTOM_LEFT_GAMING BOTTOM_RIGHT_GAMING
         layer_navigation {
             label = "NAV";
             bindings = <
-&out OUT_TOG   &to LTyp   &kp GRAVE   &mo LMou     &none              &none       &kp HOME   &kp UP     &kp PAGE_UP     &kp PSCRN  
+&out OUT_TOG   &to LTyp   &kp GRAVE   &mo LMou     &bt BT_CLR         &none       &kp HOME   &kp UP     &kp PAGE_UP     &kp PSCRN  
 &to LRPG       &to LMMO   &kp TAB     &mo LSys     &kp ENTER          &kp ENTER   &kp LEFT   &none      &kp RIGHT       &kp SEMI
 &kp LCTL       &kp LALT   &kp LGUI    &kp LSHIFT   &none       POTS   &kp TAB     &kp END    &kp DOWN   &kp PAGE_DOWN   &none
 BOTTOM_LEFT BOTTOM_RIGHT
